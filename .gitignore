@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets (keep templates only)
+.env
+.env.*
+dark.env
+*.env
+!.env.example
+
+# Build & local uploads
+dist/
+uploads/
+*.log
+.DS_Store
+Thumbs.db
